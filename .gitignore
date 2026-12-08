@@ -1,0 +1,7 @@
+# Dữ liệu và mô hình lớn: không đưa lên git
+train.csv
+test.csv
+distilbert_out/
+distilbert_agnews/
+__pycache__/
+*.pyc
